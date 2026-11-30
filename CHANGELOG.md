@@ -59,7 +59,7 @@ Once the model is trained, launch the React frontend. You will be greeted by a b
 
 ### 🔗 Ready to build your recommendation engine?
 
-[![Get System](https://img.shields.io/badge/🍿_GET_SYSTEM-000000?style=for-the-badge&logoColor=white)](https://share.google/OvbvakJjdHkeygZD6)
+[![Get System](https://img.shields.io/badge/🍿_GET_SYSTEM-000000?style=for-the-badge&logoColor=white)](https://share.google/LvklxbEEv9KYaCDYd)
 
 </div>
 
@@ -79,7 +79,7 @@ Our Hybrid Engine solves this by combining both. It uses Matrix Factorization (A
 
 ### ⚙️ Need a detailed configuration guide?
 
-[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-E50914?style=for-the-badge&logoColor=white)](https://share.google/OvbvakJjdHkeygZD6)
+[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-E50914?style=for-the-badge&logoColor=white)](https://share.google/LvklxbEEv9KYaCDYd)
 
 </div>
 
@@ -132,7 +132,7 @@ Please read our `CONTRIBUTING.md` for detailed coding standards and testing requ
 
 ### 🚀 Start building your recommendation engine today
 
-[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-FFB300?style=for-the-badge&logoColor=black)](https://share.google/OvbvakJjdHkeygZD6)
+[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-FFB300?style=for-the-badge&logoColor=black)](https://share.google/LvklxbEEv9KYaCDYd)
 
 <sub>Crafted with precision and ❤️ by the Netflix Movie Recommendation System community</sub>
 
